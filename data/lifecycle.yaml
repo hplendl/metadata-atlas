@@ -1,0 +1,581 @@
+# End-of-support catalog used by ArcGIS Atlas.
+# Dates are taken from the vendor's official lifecycle pages. endoflife.date
+# is used only as a cross-check and is never the sole source of a verified date.
+# status values:
+#   verified  – calendar date printed on the cited official page
+#   derived   – computed from a formula printed on the official page (not a printed calendar date)
+#   month     – official page lists year and month only
+#   unverified – product is in scope but no official calendar date was confirmed
+# Never guess a date. If a date is unknown, leave it null and mark unverified.
+#
+# checked_on: 2026-11-25 (America/Chicago)
+
+catalog_checked_on: "2026-11-25"
+
+sources:
+  esri_enterprise_lifecycle: https://support.esri.com/en-us/products/arcgis-enterprise/life-cycle
+  esri_pro_lifecycle: https://support.esri.com/en-us/products/arcgis-pro/life-cycle
+  esri_arcmap_lifecycle: https://support.esri.com/en-us/products/arcmap/life-cycle
+  esri_desktop_retirement: https://www.esri.com/en-us/arcgis/products/arcgis-desktop/overview
+  esri_metadata_iso: https://pro.arcgis.com/en/pro-app/3.6/help/metadata/create-iso-19115-and-iso-19139-metadata.htm
+  esri_metadata_styles: https://pro.arcgis.com/en/pro-app/3.6/help/metadata/set-metadata-options.htm
+  esri_metadata_export: https://pro.arcgis.com/en/pro-app/3.6/help/metadata/export-metadata-to-a-standard-format.htm
+  esri_metadata_edit: https://pro.arcgis.com/en/pro-app/3.6/help/metadata/view-and-edit-metadata.htm
+  postgresql_versioning: https://www.postgresql.org/support/versioning/
+  python_devguide: https://devguide.python.org/versions/
+  dotnet_support_policy: https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core
+  windows_server_2016: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016
+  windows_server_2019: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2019
+  windows_server_2022: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2022
+  windows_server_2025: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2025
+  sql_server_2016: https://learn.microsoft.com/en-us/lifecycle/products/sql-server-2016
+  sql_server_2017: https://learn.microsoft.com/en-us/lifecycle/products/sql-server-2017
+  sql_server_2019: https://learn.microsoft.com/en-us/lifecycle/products/sql-server-2019
+  sql_server_2022: https://learn.microsoft.com/en-us/lifecycle/products/sql-server-2022
+
+# Esri states that Portal for ArcGIS, ArcGIS Server, ArcGIS Data Store,
+# ArcGIS Web Adaptor, and ArcGIS Server licensing roles follow the same
+# product life cycle as the matching ArcGIS Enterprise version.
+# See https://support.esri.com/en-us/products/arcgis-enterprise/life-cycle
+aliases:
+  arcgis-server: arcgis-enterprise
+  portal-for-arcgis: arcgis-enterprise
+  arcgis-data-store: arcgis-enterprise
+  arcgis-web-adaptor: arcgis-enterprise
+  arcgis-desktop: arcmap
+  arcmap: arcmap
+
+products:
+  - id: arcgis-enterprise
+    name: ArcGIS Enterprise
+    vendor: Esri
+    source_url: https://support.esri.com/en-us/products/arcgis-enterprise/life-cycle
+    checked_on: "2026-11-25"
+    notes: >
+      Official Esri life cycle table for ArcGIS Enterprise on Windows/Linux,
+      retrieved 2026-11-25. Portal, Server, Data Store, and Web Adaptor share
+      these dates for a given release. ArcGIS Enterprise on Kubernetes has a
+      separate life cycle and is not dated here. Versions earlier than 10.8
+      are in Retirement; exact earlier dates were not transcribed.
+    versions:
+      - version: "12.2"
+        release: "2026-11-17"
+        mainstream_end: null
+        eol: null
+        status: unverified
+        source_url: https://support.esri.com/en-us/products/arcgis-enterprise/life-cycle
+        notes: Short-term support. General availability until the next release; extended support for 6 months; retirement is "Next Release + 6 months". No next-release date was published, so no calendar retirement date is recorded.
+      - version: "12.1"
+        release: "2026-05-21"
+        mainstream_end: "2026-11-17"
+        eol: "2029-11-17"
+        status: derived
+        source_url: https://support.esri.com/en-us/products/arcgis-enterprise/life-cycle
+        notes: Long-term support. The page lists retirement as "Next Release + 3 years". 12.2 was released on November 17, 2026, so the retirement date is derived as November 17, 2029. That calendar date is not printed on the page.
+      - version: "12.0"
+        release: "2025-11-18"
+        mainstream_end: "2026-05-20"
+        eol: "2026-12-01"
+        status: verified
+        source_url: https://support.esri.com/en-us/products/arcgis-enterprise/life-cycle
+        notes: Short-term support release.
+      - version: "11.5"
+        release: "2025-05-22"
+        mainstream_end: "2027-05-31"
+        extended_end: "2029-05-31"
+        mature_end: "2031-05-31"
+        eol: "2031-06-01"
+        status: verified
+        source_url: https://support.esri.com/en-us/products/arcgis-enterprise/life-cycle
+        notes: Long-term support release.
+      - version: "11.4"
+        release: "2024-11-07"
+        mainstream_end: "2026-04-30"
+        mature_end: "2027-11-30"
+        eol: "2027-12-01"
+        status: verified
+        source_url: https://support.esri.com/en-us/products/arcgis-enterprise/life-cycle
+        notes: Short-term support release.
+      - version: "11.3"
+        release: "2024-05-23"
+        mainstream_end: "2026-05-31"
+        extended_end: "2028-05-31"
+        mature_end: "2030-05-31"
+        eol: "2030-06-01"
+        status: verified
+        source_url: https://support.esri.com/en-us/products/arcgis-enterprise/life-cycle
+        notes: Long-term support release.
+      - version: "11.2"
+        release: "2023-11-09"
+        mainstream_end: "2025-05-31"
+        mature_end: "2026-11-30"
+        eol: "2026-12-01"
+        status: verified
+        source_url: https://support.esri.com/en-us/products/arcgis-enterprise/life-cycle
+        notes: Short-term support release.
+      - version: "11.1"
+        release: "2023-04-20"
+        mainstream_end: "2025-04-30"
+        extended_end: "2027-04-30"
+        mature_end: "2029-04-30"
+        eol: "2029-05-01"
+        status: verified
+        source_url: https://support.esri.com/en-us/products/arcgis-enterprise/life-cycle
+        notes: Long-term support release.
+      - version: "11.0"
+        release: "2022-07-22"
+        mainstream_end: "2024-01-31"
+        mature_end: "2025-07-31"
+        eol: "2025-08-01"
+        status: verified
+        source_url: https://support.esri.com/en-us/products/arcgis-enterprise/life-cycle
+        notes: Short-term support release. Retired.
+      - version: "10.9.1"
+        release: "2021-11-18"
+        mainstream_end: "2023-11-30"
+        extended_end: "2025-11-30"
+        mature_end: "2027-11-30"
+        eol: "2027-12-01"
+        status: verified
+        source_url: https://support.esri.com/en-us/products/arcgis-enterprise/life-cycle
+        notes: Long-term support release. Last Enterprise release with the ArcMap-based runtime.
+      - version: "10.9"
+        release: "2021-05-06"
+        mainstream_end: "2022-10-31"
+        mature_end: "2024-05-31"
+        eol: "2024-06-01"
+        status: verified
+        source_url: https://support.esri.com/en-us/products/arcgis-enterprise/life-cycle
+        notes: Short-term support release. Retired.
+
+  - id: arcgis-pro
+    name: ArcGIS Pro
+    vendor: Esri
+    source_url: https://support.esri.com/en-us/products/arcgis-pro/life-cycle
+    checked_on: "2026-11-25"
+    notes: >
+      Official Esri ArcGIS Pro life cycle table, retrieved 2026-11-25.
+      Patches for a major version share that version's retirement date.
+      Versions earlier than 3.1.8 are in Retirement; exact earlier dates were not transcribed.
+      ArcGIS Pro 3.8 starts a new LTS/STS policy; 3.7 and earlier are unchanged.
+    versions:
+      - version: "3.8"
+        release: "2026-11-19"
+        mainstream_end: null
+        eol: null
+        status: unverified
+        source_url: https://support.esri.com/en-us/products/arcgis-pro/life-cycle
+        notes: Retirement is listed as "Next STS Release (~1 Year)". No calendar date is printed.
+      - version: "3.7"
+        release: "2026-05-14"
+        mainstream_end: "2028-05-31"
+        mature_end: "2029-05-31"
+        eol: "2029-06-01"
+        status: verified
+        source_url: https://support.esri.com/en-us/products/arcgis-pro/life-cycle
+      - version: "3.6"
+        release: "2025-11-13"
+        mainstream_end: "2027-05-31"
+        mature_end: "2028-11-30"
+        eol: "2028-12-01"
+        status: verified
+        source_url: https://support.esri.com/en-us/products/arcgis-pro/life-cycle
+      - version: "3.5"
+        release: "2025-05-05"
+        mainstream_end: "2027-05-31"
+        mature_end: "2028-05-31"
+        eol: "2028-06-01"
+        status: verified
+        source_url: https://support.esri.com/en-us/products/arcgis-pro/life-cycle
+        notes: General-availability end and retirement taken from the 3.5 / 3.5.x rows (June 01, 2028). Some 3.5.x patch rows list a different mature-support window; retirement is consistent at June 01, 2028.
+      - version: "3.4"
+        release: "2024-11-07"
+        mainstream_end: "2026-05-31"
+        mature_end: "2027-11-30"
+        eol: "2027-12-01"
+        status: verified
+        source_url: https://support.esri.com/en-us/products/arcgis-pro/life-cycle
+      - version: "3.3"
+        release: "2024-05-07"
+        mainstream_end: "2026-05-31"
+        mature_end: "2027-05-31"
+        eol: "2027-06-01"
+        status: verified
+        source_url: https://support.esri.com/en-us/products/arcgis-pro/life-cycle
+      - version: "3.2"
+        release: "2023-11-07"
+        mainstream_end: "2025-05-31"
+        mature_end: "2026-11-30"
+        eol: "2026-12-01"
+        status: verified
+        source_url: https://support.esri.com/en-us/products/arcgis-pro/life-cycle
+
+  - id: arcmap
+    name: ArcMap / ArcGIS Desktop
+    vendor: Esri
+    source_url: https://www.esri.com/en-us/arcgis/products/arcgis-desktop/overview
+    checked_on: "2026-11-25"
+    notes: >
+      Esri's ArcGIS Desktop retirement page states that ArcGIS Desktop and
+      ArcMap retired on March 1, 2026. The support.esri.com ArcMap life cycle
+      page confirms that 10.8.x is the final series and is deprecated, but the
+      retirement calendar date was taken from the retirement overview page.
+    versions:
+      - version: "10.8"
+        release: null
+        mainstream_end: null
+        eol: "2026-03-01"
+        status: verified
+        source_url: https://www.esri.com/en-us/arcgis/products/arcgis-desktop/overview
+        notes: "Esri, 'When did ArcGIS Desktop retire? ArcGIS Desktop and ArcMap retired on March 1, 2026.' Also see https://support.esri.com/en-us/products/arcmap/life-cycle"
+      - version: "10.8.2"
+        release: null
+        mainstream_end: null
+        eol: "2026-03-01"
+        status: verified
+        source_url: https://www.esri.com/en-us/arcgis/products/arcgis-desktop/overview
+        notes: Same retirement date as the 10.8.x series.
+      - version: "10.8.1"
+        release: null
+        mainstream_end: null
+        eol: "2026-03-01"
+        status: verified
+        source_url: https://www.esri.com/en-us/arcgis/products/arcgis-desktop/overview
+
+  - id: windows-server
+    name: Windows Server
+    vendor: Microsoft
+    source_url: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016
+    checked_on: "2026-11-25"
+    notes: >
+      Dates are the Support Dates Listing values on each Microsoft Learn
+      lifecycle product page, shown there in Pacific Time. Extended End Date
+      is often printed as 6:59:59 AM PT on the morning listed here.
+    versions:
+      - version: "2025"
+        release: "2024-11-01"
+        mainstream_end: "2029-11-14"
+        eol: "2034-11-15"
+        status: verified
+        source_url: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2025
+        notes: "Start 11/1/2024 8:00 AM PT; Mainstream End 11/14/2029 6:59:59 AM PT; Extended End 11/15/2034 6:59:59 AM PT."
+      - version: "2022"
+        release: "2021-08-18"
+        mainstream_end: "2026-10-14"
+        eol: "2031-10-15"
+        status: verified
+        source_url: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2022
+        notes: "Start 8/18/2021; Mainstream End 10/14/2026 6:59:59 AM PT; Extended End 10/15/2031 6:59:59 AM PT."
+      - version: "2019"
+        release: "2018-11-13"
+        mainstream_end: "2024-01-10"
+        eol: "2029-01-10"
+        status: verified
+        source_url: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2019
+        notes: "Start 11/13/2018; Mainstream End 1/10/2024 6:59:59 AM PT; Extended End 1/10/2029 6:59:59 AM PT."
+      - version: "2016"
+        release: "2016-10-15"
+        mainstream_end: "2022-01-12"
+        eol: "2027-01-13"
+        status: verified
+        source_url: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016
+        notes: "Start 10/15/2016; Mainstream End 1/12/2022 6:59:59 AM PT; Extended End 1/13/2027 6:59:59 AM PT. Extended Security Updates are listed separately on the same page and are not treated as product support."
+      - version: "2012 R2"
+        release: null
+        mainstream_end: null
+        eol: null
+        status: unverified
+        source_url: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2012-r2
+        notes: Official product page not fully transcribed in this catalog revision. Do not invent a date.
+      - version: "2012"
+        release: null
+        mainstream_end: null
+        eol: null
+        status: unverified
+        source_url: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2012
+        notes: Official product page not fully transcribed in this catalog revision.
+
+  - id: sql-server
+    name: Microsoft SQL Server
+    vendor: Microsoft
+    source_url: https://learn.microsoft.com/en-us/lifecycle/products/sql-server-2016
+    checked_on: "2026-11-25"
+    versions:
+      - version: "2022"
+        release: "2022-11-16"
+        mainstream_end: "2028-01-12"
+        eol: "2033-01-12"
+        status: verified
+        source_url: https://learn.microsoft.com/en-us/lifecycle/products/sql-server-2022
+        notes: "Start 11/16/2022; Mainstream End 1/12/2028 6:59:59 AM PT; Extended End 1/12/2033 6:59:59 AM PT."
+      - version: "2019"
+        release: "2019-11-04"
+        mainstream_end: "2025-03-01"
+        eol: "2030-01-09"
+        status: verified
+        source_url: https://learn.microsoft.com/en-us/lifecycle/products/sql-server-2019
+        notes: "Start 11/4/2019; Mainstream End 3/1/2025 6:59:59 AM PT; Extended End 1/9/2030 6:59:59 AM PT."
+      - version: "2017"
+        release: "2017-09-29"
+        mainstream_end: "2022-10-12"
+        eol: "2027-10-13"
+        status: verified
+        source_url: https://learn.microsoft.com/en-us/lifecycle/products/sql-server-2017
+        notes: "Start 9/29/2017; Mainstream End 10/12/2022 6:59:59 AM PT; Extended End 10/13/2027 6:59:59 AM PT."
+      - version: "2016"
+        release: "2016-06-01"
+        mainstream_end: "2021-07-14"
+        eol: "2026-07-15"
+        status: verified
+        source_url: https://learn.microsoft.com/en-us/lifecycle/products/sql-server-2016
+        notes: "Start 6/1/2016; Mainstream End 7/14/2021 6:59:59 AM PT; Extended End 7/15/2026 6:59:59 AM PT."
+      - version: "2025"
+        release: null
+        mainstream_end: null
+        eol: null
+        status: unverified
+        source_url: https://learn.microsoft.com/en-us/lifecycle/products/
+        notes: Listed as supported by ArcGIS Enterprise 12.1 system requirements, but a Microsoft lifecycle calendar date was not confirmed in this catalog revision.
+
+  - id: postgresql
+    name: PostgreSQL
+    vendor: PostgreSQL Global Development Group
+    source_url: https://www.postgresql.org/support/versioning/
+    checked_on: "2026-11-25"
+    notes: Official versioning policy page, "Final Release" column treated as end of life.
+    versions:
+      - version: "19"
+        release: "2026-11-19"
+        eol: "2031-11-19"
+        status: verified
+        source_url: https://www.postgresql.org/support/versioning/
+      - version: "18"
+        release: "2025-09-25"
+        eol: "2030-11-14"
+        status: verified
+        source_url: https://www.postgresql.org/support/versioning/
+      - version: "17"
+        release: "2024-09-26"
+        eol: "2029-11-08"
+        status: verified
+        source_url: https://www.postgresql.org/support/versioning/
+      - version: "16"
+        release: "2023-09-14"
+        eol: "2028-11-09"
+        status: verified
+        source_url: https://www.postgresql.org/support/versioning/
+      - version: "15"
+        release: "2022-10-13"
+        eol: "2027-11-11"
+        status: verified
+        source_url: https://www.postgresql.org/support/versioning/
+      - version: "14"
+        release: "2021-09-30"
+        eol: "2026-11-12"
+        status: verified
+        source_url: https://www.postgresql.org/support/versioning/
+      - version: "13"
+        release: "2020-09-24"
+        eol: "2025-11-13"
+        status: verified
+        source_url: https://www.postgresql.org/support/versioning/
+      - version: "12"
+        release: "2019-10-03"
+        eol: "2024-11-21"
+        status: verified
+        source_url: https://www.postgresql.org/support/versioning/
+      - version: "11"
+        release: "2018-10-18"
+        eol: "2023-11-09"
+        status: verified
+        source_url: https://www.postgresql.org/support/versioning/
+      - version: "10"
+        release: "2017-10-05"
+        eol: "2022-11-10"
+        status: verified
+        source_url: https://www.postgresql.org/support/versioning/
+
+  - id: postgis
+    name: PostGIS
+    vendor: PostGIS Project / OSGeo
+    source_url: https://postgis.net/
+    checked_on: "2026-11-25"
+    notes: No standalone official end-of-life calendar was confirmed. Supported PostGIS versions are taken from the ArcGIS Enterprise system requirements pages and flagged only as a pairing against Enterprise, not as a PostGIS EOL date.
+    versions: []
+
+  - id: oracle-database
+    name: Oracle Database
+    vendor: Oracle
+    source_url: https://www.oracle.com/support/lifetime-support/
+    checked_on: "2026-11-25"
+    notes: Oracle Lifetime Support dates were not independently confirmed from an official calendar table in this catalog revision. Versions appear in Esri system requirements for pairing checks only.
+    versions: []
+
+  - id: sap-hana
+    name: SAP HANA
+    vendor: SAP
+    source_url: https://www.sap.com/
+    checked_on: "2026-11-25"
+    notes: No official SAP HANA end-of-maintenance calendar was confirmed in this catalog revision. Esri 10.9.1 requirements list SAP HANA 1.0 SPS09–SPS12 and 2.0 SPS02 and later for pairing checks only.
+    versions: []
+
+  - id: dotnet
+    name: .NET
+    vendor: Microsoft
+    source_url: https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core
+    checked_on: "2026-11-25"
+    notes: Official .NET support-policy table, retrieved 2026-11-25.
+    versions:
+      - version: "11"
+        release: "2026-11-10"
+        eol: "2028-11-14"
+        status: verified
+        source_url: https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core
+        notes: STS. Original release November 10, 2026; end of support November 14, 2028.
+      - version: "10"
+        release: "2025-11-11"
+        eol: "2028-11-14"
+        status: verified
+        source_url: https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core
+        notes: LTS. Original release November 11, 2025; end of support November 14, 2028.
+      - version: "9"
+        release: "2024-11-12"
+        eol: "2026-11-10"
+        status: verified
+        source_url: https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core
+        notes: End of support November 10, 2026.
+      - version: "8"
+        release: "2023-11-14"
+        eol: "2026-11-10"
+        status: verified
+        source_url: https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core
+        notes: LTS. End of support November 10, 2026.
+
+  - id: dotnet-framework
+    name: .NET Framework
+    vendor: Microsoft
+    source_url: https://learn.microsoft.com/en-us/lifecycle/products/microsoft-net-framework
+    checked_on: "2026-11-25"
+    notes: >
+      A distinct calendar end date for .NET Framework 4.8 / 4.8.1 was not
+      confirmed in this revision. Esri ArcGIS Server 10.9.1 requires
+      .NET Framework 4.5.2 or later for the .NET Extension Support feature
+      (https://enterprise.arcgis.com/en/system-requirements/10.9.1/windows/arcgis-server-system-requirements.htm).
+    versions:
+      - version: "4.8"
+        release: null
+        eol: null
+        status: unverified
+        source_url: https://learn.microsoft.com/en-us/lifecycle/products/microsoft-net-framework
+        notes: Official end date not confirmed here. Lifecycle typically follows the hosting Windows version; do not invent a date.
+      - version: "4.5.2"
+        release: null
+        eol: null
+        status: unverified
+        source_url: https://learn.microsoft.com/en-us/lifecycle/products/microsoft-net-framework
+
+  - id: python
+    name: Python
+    vendor: Python Software Foundation
+    source_url: https://devguide.python.org/versions/
+    checked_on: "2026-11-25"
+    notes: Official Python developer's guide version table, retrieved 2026-11-25. Some end-of-life values are published as year-month only.
+    versions:
+      - version: "3.15"
+        release: "2026-10-09"
+        eol: "2031-10"
+        status: month
+        source_url: https://devguide.python.org/versions/
+        notes: End of life listed as 2031-10 (no day).
+      - version: "3.14"
+        release: "2025-10-07"
+        eol: "2030-10"
+        status: month
+        source_url: https://devguide.python.org/versions/
+      - version: "3.13"
+        release: "2024-10-07"
+        eol: "2029-10"
+        status: month
+        source_url: https://devguide.python.org/versions/
+      - version: "3.12"
+        release: "2023-10-02"
+        eol: "2028-10"
+        status: month
+        source_url: https://devguide.python.org/versions/
+      - version: "3.11"
+        release: "2022-10-24"
+        eol: "2027-10"
+        status: month
+        source_url: https://devguide.python.org/versions/
+      - version: "3.10"
+        release: "2021-10-04"
+        eol: "2026-10-01"
+        status: verified
+        source_url: https://devguide.python.org/versions/
+      - version: "3.9"
+        release: "2020-10-05"
+        eol: "2025-10-31"
+        status: verified
+        source_url: https://devguide.python.org/versions/
+
+  - id: oracle-jdk
+    name: Oracle JDK
+    vendor: Oracle
+    source_url: https://www.oracle.com/java/technologies/java-se-support-roadmap.html
+    checked_on: "2026-11-25"
+    notes: Official Oracle Java SE support roadmap was not fully transcribed in this catalog revision. No dates recorded.
+    versions: []
+
+  - id: tomcat
+    name: Apache Tomcat
+    vendor: Apache Software Foundation
+    source_url: https://tomcat.apache.org/whichversion.html
+    checked_on: "2026-11-25"
+    notes: Official "which version" / EOL table was not fully transcribed in this catalog revision. No dates recorded.
+    versions: []
+
+  - id: iis
+    name: Internet Information Services (IIS)
+    vendor: Microsoft
+    source_url: https://learn.microsoft.com/en-us/lifecycle/products/internet-information-services-iis
+    checked_on: "2026-11-25"
+    notes: IIS versions ship with Windows Server and typically follow the host operating system's life cycle. No separate calendar date is recorded here; roll-up uses the Windows Server node when present.
+    versions: []
+
+  - id: fme
+    name: FME Flow / FME Server
+    vendor: Safe Software
+    source_url: https://support.safe.com/
+    checked_on: "2026-11-25"
+    notes: An official Safe Software product life-cycle calendar was not confirmed in this catalog revision. No dates recorded.
+    versions: []
+
+  - id: ms-odbc-sql-server
+    name: Microsoft ODBC Driver for SQL Server
+    vendor: Microsoft
+    source_url: https://learn.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server
+    checked_on: "2026-11-25"
+    notes: >
+      Driver versions observed in Esri ArcGIS 10.9.1 SQL Server requirements
+      (Microsoft ODBC Driver 18.1, 18, 17.3, 17, 13/13.1) are used for
+      inventory only. Official driver end-of-support dates were not confirmed.
+    versions: []
+
+  - id: oracle-instant-client
+    name: Oracle Instant Client
+    vendor: Oracle
+    source_url: https://www.oracle.com/database/technologies/instant-client.html
+    checked_on: "2026-11-25"
+    notes: Official Instant Client life-cycle dates were not confirmed in this catalog revision.
+    versions: []
+
+  - id: web-browsers
+    name: Web browsers (Chrome, Firefox, Edge)
+    vendor: various
+    source_url: https://enterprise.arcgis.com/en/system-requirements/10.9.1/windows/arcgis-server-system-requirements.htm
+    checked_on: "2026-11-25"
+    notes: >
+      Esri lists Google Chrome, Mozilla Firefox, and Microsoft Edge as
+      supported for ArcGIS Server Manager at 10.9.1, without a pinned browser
+      version. These browsers are evergreen; no classic EOL date is recorded.
+    versions: []

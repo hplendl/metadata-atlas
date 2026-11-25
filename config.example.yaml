@@ -1,0 +1,77 @@
+# ArcGIS Atlas configuration.
+# Copy to config.yaml and point each environment at your own Portal / Server.
+# Secrets belong in environment variables or a prompt, never in this file.
+
+defaults:
+  timeout_seconds: 30
+  max_search_items: 50
+  verify_ssl: true
+  lifecycle: data/lifecycle.yaml
+  requirements: data/enterprise_requirements.yaml
+
+# Keyword and folder rules assign a segment tag to each catalog item.
+# Customize the lists for your organization. Unmatched items are Shared.
+segments:
+  ElecDist:
+    keywords: ["electric distribution", "elec dist", "eledist", "feeder", "distribution circuit"]
+    folders: ["ElecDist", "ElectricDistribution"]
+  ElecTrans:
+    keywords: ["electric transmission", "elec trans", "eletrans", "transmission line"]
+    folders: ["ElecTrans", "ElectricTransmission"]
+  GasDist:
+    keywords: ["gas distribution", "gas dist", "gasdist", "service pipe"]
+    folders: ["GasDist", "GasDistribution"]
+  GasTrans:
+    keywords: ["gas transmission", "gas trans", "gastrans", "pipeline", "compressor"]
+    folders: ["GasTrans", "GasTransmission"]
+  Fiber:
+    keywords: ["fiber", "fibre", "optic", "telecom", "communications cable"]
+    folders: ["Fiber", "Telecom", "Communications"]
+  Shared:
+    keywords: ["shared", "enterprise", "basemap", "common"]
+    folders: ["Shared", "Common", "Basemaps"]
+    default: true
+
+environments:
+  # Public Esri sample endpoints used by the shipped example report.
+  # Auth is anonymous; no tokens required.
+  sample:
+    auth: anonymous
+    portal: https://www.arcgis.com
+    servers:
+      - https://sampleserver6.arcgisonline.com/arcgis
+    search:
+      query: >-
+        sampleserver6
+        (type:"Web Map" OR type:"Web Mapping Application" OR type:"Dashboard"
+        OR type:"Web Experience" OR type:"Feature Service" OR type:"Map Service")
+      max_items: 40
+
+  # Example of a typical on-premises layout. Fill in your URLs and use
+  # ATLAS_USERNAME / ATLAS_PASSWORD or ATLAS_TOKEN at runtime.
+  dev:
+    auth: token
+    portal: https://gisdev.example.com/portal
+    servers:
+      - https://gisdev.example.com/server
+    search:
+      query: 'type:"Web Map" OR type:"Web Mapping Application" OR type:"Dashboard" OR type:"Web Experience" OR type:"Feature Service" OR type:"Map Service" OR type:"Image Service"'
+      max_items: 500
+
+  test:
+    auth: token
+    portal: https://gistest.example.com/portal
+    servers:
+      - https://gistest.example.com/server
+    search:
+      query: 'type:"Web Map" OR type:"Web Mapping Application" OR type:"Dashboard" OR type:"Web Experience" OR type:"Feature Service" OR type:"Map Service" OR type:"Image Service"'
+      max_items: 500
+
+  prod:
+    auth: token
+    portal: https://gis.example.com/portal
+    servers:
+      - https://gis.example.com/server
+    search:
+      query: 'type:"Web Map" OR type:"Web Mapping Application" OR type:"Dashboard" OR type:"Web Experience" OR type:"Feature Service" OR type:"Map Service" OR type:"Image Service"'
+      max_items: 2000

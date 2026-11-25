@@ -1,0 +1,58 @@
+# Supported OS, database, and .NET combinations from official
+# ArcGIS Enterprise system requirements pages.
+# Used to flag pairings that Esri does not list as supported.
+# Only versions read from those pages are recorded. checked_on: 2026-11-25
+
+checked_on: "2026-11-25"
+
+releases:
+  - version: "10.9.1"
+    source_urls:
+      - https://enterprise.arcgis.com/en/system-requirements/10.9.1/windows/arcgis-server-system-requirements.htm
+      - https://enterprise.arcgis.com/en/system-requirements/10.9.1/windows/database-requirements-sqlserver.htm
+      - https://enterprise.arcgis.com/en/system-requirements/10.9.1/windows/database-requirements-postgresql.htm
+      - https://enterprise.arcgis.com/en/system-requirements/10.9.1/windows/database-requirements-oracle.htm
+      - https://enterprise.arcgis.com/en/system-requirements/10.9.1/windows/database-requirements-sap-hana.htm
+    os:
+      windows_server: ["2022", "2019", "2016", "2012 R2", "2012"]
+    databases:
+      sql_server: ["2022", "2019", "2017", "2016"]
+      postgresql: ["13", "12", "11", "10"]
+      oracle: ["19c", "18c", "12c R2", "12c R1"]
+      sap_hana: ["2.0", "1.0"]
+    runtimes:
+      dotnet_framework: "4.5.2+"
+    browsers: ["Google Chrome", "Mozilla Firefox", "Microsoft Edge"]
+    notes: >
+      .NET Extension Support requires Microsoft .NET Framework 4.5.2 or later.
+      PostgreSQL minimum certified minors were 13.3, 12.7, 11.12, and 10.17,
+      with PostGIS 3.1 (on 13) or 3.0.1 (on 10–12). Oracle minimum patched
+      versions 12.1.0.2, 12.2.0.1, 18.3/18.4, 19.3. SAP HANA 1.0 SPS09–SPS12
+      and 2.0 SPS02 and later. SQL Server clients include Microsoft ODBC
+      Driver 18.1, 18, 17.3, 17, and 13/13.1 depending on the engine version.
+
+  - version: "11.5"
+    source_urls:
+      - https://enterprise.arcgis.com/en/system-requirements/11.5/windows/arcgis-server-system-requirements.htm
+      - https://enterprise.arcgis.com/en/system-requirements/11.5/windows/database-requirements-postgresql.htm
+    os:
+      windows_server: ["2025", "2022", "2019", "2016"]
+    databases:
+      postgresql: ["16", "15", "14", "13"]
+    notes: >
+      Windows Server list taken from the 11.5 ArcGIS Server system requirements
+      page. PostgreSQL 16.8, 15.12, 14.17, and 13.20 with PostGIS 3.5 (PostGIS
+      3.5.3 and 3.6.0 are not supported, per the 11.5 PostgreSQL requirements
+      page). Other database engines for 11.5 were not fully transcribed here.
+
+  - version: "12.1"
+    source_urls:
+      - https://enterprise.arcgis.com/en/system-requirements/12.1/windows/database-requirements-sqlserver.htm
+    os: {}
+    databases:
+      sql_server: ["2025", "2022", "2019"]
+    notes: >
+      SQL Server 2025, 2022, and 2019 are listed on the 12.1 SQL Server
+      requirements page. The 12.1 Windows Server list was not confirmed from
+      the system requirements page in this revision, so OS pairings for 12.1
+      are not flagged.

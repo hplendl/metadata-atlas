@@ -1,0 +1,76 @@
+{
+  "environment": "fixture",
+  "nodes": [
+    {
+      "id": "item|app1",
+      "type": "app",
+      "name": "Wildfire Response App",
+      "url": "https://www.arcgis.com/apps/View/index.html?appid=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "item_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "owner": "sampleowner",
+      "segment": "Shared",
+      "summary": "Public sample app"
+    },
+    {
+      "id": "item|map1",
+      "type": "webmap",
+      "name": "Wildfire Map",
+      "url": "https://www.arcgis.com/home/item.html?id=bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "item_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "owner": "sampleowner",
+      "segment": "Shared"
+    },
+    {
+      "id": "layer|https://sampleserver6.arcgisonline.com/arcgis/rest/services/Wildfire/FeatureServer/0",
+      "type": "layer",
+      "name": "Wildfire Events",
+      "url": "https://sampleserver6.arcgisonline.com/arcgis/rest/services/Wildfire/FeatureServer/0",
+      "segment": "Shared",
+      "source": "https://sampleserver6.arcgisonline.com/arcgis/rest/services/Wildfire/FeatureServer"
+    },
+    {
+      "id": "service|https://sampleserver6.arcgisonline.com/arcgis/rest/services/Wildfire/FeatureServer",
+      "type": "service",
+      "name": "Wildfire",
+      "url": "https://sampleserver6.arcgisonline.com/arcgis/rest/services/Wildfire/FeatureServer",
+      "segment": "Shared",
+      "product": "arcgis-server",
+      "version": "10.91"
+    },
+    {
+      "id": "server|https://sampleserver6.arcgisonline.com/arcgis",
+      "type": "server",
+      "name": "sampleserver6.arcgisonline.com/arcgis",
+      "url": "https://sampleserver6.arcgisonline.com/arcgis",
+      "product": "arcgis-enterprise",
+      "version": "10.9.1"
+    },
+    {
+      "id": "item|deaditem000000000000000000000001",
+      "type": "item",
+      "name": "deaditem000000000000000000000001",
+      "item_id": "deaditem000000000000000000000001",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/deaditem000000000000000000000001",
+      "broken": true,
+      "broken_reason": "deleted or inaccessible item",
+      "segment": "Shared"
+    },
+    {
+      "id": "service|https://sampleserver6.arcgisonline.com/arcgis/rest/services/DoesNotExist/MapServer",
+      "type": "service",
+      "name": "DoesNotExist",
+      "url": "https://sampleserver6.arcgisonline.com/arcgis/rest/services/DoesNotExist/MapServer",
+      "broken": true,
+      "broken_reason": "dead service URL",
+      "segment": "Shared"
+    }
+  ],
+  "edges": [
+    {"source": "item|app1", "target": "item|map1", "type": "uses", "evidence": "app references web map"},
+    {"source": "item|map1", "target": "layer|https://sampleserver6.arcgisonline.com/arcgis/rest/services/Wildfire/FeatureServer/0", "type": "uses", "evidence": "web map layer"},
+    {"source": "layer|https://sampleserver6.arcgisonline.com/arcgis/rest/services/Wildfire/FeatureServer/0", "target": "service|https://sampleserver6.arcgisonline.com/arcgis/rest/services/Wildfire/FeatureServer", "type": "uses", "evidence": "layer of service"},
+    {"source": "service|https://sampleserver6.arcgisonline.com/arcgis/rest/services/Wildfire/FeatureServer", "target": "server|https://sampleserver6.arcgisonline.com/arcgis", "type": "uses", "evidence": "published on server"},
+    {"source": "item|app1", "target": "item|deaditem000000000000000000000001", "type": "uses", "evidence": "referenced item", "broken": true, "broken_reason": "deleted or inaccessible item"},
+    {"source": "item|map1", "target": "service|https://sampleserver6.arcgisonline.com/arcgis/rest/services/DoesNotExist/MapServer", "type": "uses", "evidence": "broken layer URL", "broken": true, "broken_reason": "dead service URL"}
+  ]
+}
