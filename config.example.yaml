@@ -1,4 +1,4 @@
-# ArcGIS Atlas configuration.
+# Metadata Atlas configuration.
 # Copy to config.yaml and point each environment at your own Portal / Server.
 # Secrets belong in environment variables or a prompt, never in this file.
 

@@ -149,7 +149,7 @@ TEMPLATE = r"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ArcGIS Atlas — dependency and metadata catalog</title>
+<title>Metadata Atlas — dependency and metadata catalog</title>
 <style>
   :root {
     --bg: #f4f1ea;
@@ -215,7 +215,7 @@ TEMPLATE = r"""<!DOCTYPE html>
 </head>
 <body>
 <header>
-  <h1>ArcGIS Atlas</h1>
+  <h1>Metadata Atlas</h1>
   <p>Dependency, lifecycle, and metadata catalog · __ENVIRONMENT__ · generated __AS_OF__</p>
 </header>
 <div class="wrap">

@@ -20,7 +20,7 @@ class AtlasClient:
         verify_ssl: bool = True,
         token: str | None = None,
         api_key: str | None = None,
-        user_agent: str = "arcgis-atlas/0.1",
+        user_agent: str = "metadata-atlas/0.1",
     ) -> None:
         self.timeout = timeout
         self.verify_ssl = verify_ssl

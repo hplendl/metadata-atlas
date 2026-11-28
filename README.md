@@ -1,10 +1,10 @@
-# ArcGIS Atlas
+# Metadata Atlas
 
 Catalog the applications, web maps, feature and map services, and servers in an ArcGIS enterprise — then show what depends on what, how complete the metadata is, and when each dependency reaches end of support.
 
 The crawler is read-only by default. Metadata writes are dry-run unless you pass `--apply`.
 
-![ArcGIS Atlas report](docs/screenshot.png)
+![Metadata Atlas report](docs/screenshot.png)
 
 The screenshot is the sample report built from public Esri endpoints ([ArcGIS Online](https://www.arcgis.com) and [SampleServer6](https://sampleserver6.arcgisonline.com/arcgis/rest/services)), generated on 2026-11-25.
 
@@ -25,8 +25,8 @@ The screenshot is the sample report built from public Esri endpoints ([ArcGIS On
 Python 3.10 or later. No ArcPy.
 
 ```bash
-git clone https://github.com/hplendl/arcgis-atlas.git
-cd arcgis-atlas
+git clone https://github.com/hplendl/metadata-atlas.git
+cd metadata-atlas
 python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e .

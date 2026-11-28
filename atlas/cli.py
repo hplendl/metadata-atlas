@@ -27,7 +27,7 @@ def build_parser() -> argparse.ArgumentParser:
         prog="atlas",
         description="Catalog ArcGIS Portal, ArcGIS Online, and ArcGIS Server metadata and dependencies.",
     )
-    parser.add_argument("--version", action="version", version=f"arcgis-atlas {__version__}")
+    parser.add_argument("--version", action="version", version=f"metadata-atlas {__version__}")
     sub = parser.add_subparsers(dest="cmd", required=True)
 
     crawl = sub.add_parser("crawl", help="Discover items and services (read-only) and write a graph")
