@@ -6,7 +6,7 @@ The crawler is read-only by default. Metadata writes are dry-run unless you pass
 
 ![Metadata Atlas report](docs/screenshot.png)
 
-The screenshot is the sample report built from public Esri endpoints ([ArcGIS Online](https://www.arcgis.com) and [SampleServer6](https://sampleserver6.arcgisonline.com/arcgis/rest/services)), generated on 2026-11-25.
+The screenshot is the sample report built from public Esri endpoints ([ArcGIS Online](https://www.arcgis.com) and [SampleServer6](https://sampleserver6.arcgisonline.com/arcgis/rest/services)), generated on 2026-11-29.
 
 ## Features
 
