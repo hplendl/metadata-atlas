@@ -8,6 +8,15 @@ The crawler is read-only by default. Metadata writes are dry-run unless you pass
 
 The screenshot is the sample report built from public Esri endpoints ([ArcGIS Online](https://www.arcgis.com) and [SampleServer6](https://sampleserver6.arcgisonline.com/arcgis/rest/services)), generated on 2026-11-29.
 
+## Video walkthrough
+
+A 4-minute narrated overview of what Metadata Atlas does and the steps to use it.
+
+- [Watch the video on GitHub](https://github.com/hplendl/metadata-atlas/blob/main/docs/video/Metadata_Atlas_Explainer.mp4)
+- [MP4](docs/video/Metadata_Atlas_Explainer.mp4)
+- [MP3](docs/video/Metadata_Atlas_Explainer.mp3)
+- [Transcript](docs/video/transcript.md)
+
 ## Features
 
 - **Crawl** Portal / ArcGIS Online items (Web Mapping Applications, Experience Builder, Dashboards, Web Maps, Feature / Map / Image service items) and ArcGIS Server directories (folders, services, layers). With admin access, also machines, versions, and registered data stores.
